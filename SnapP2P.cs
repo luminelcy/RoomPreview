@@ -761,8 +761,8 @@ namespace RoomPreview
                     return;
                 }
                 if (HasPrefix(buf, n, "HELLO|"))
-                    if (_helloMismatch) { Log("snap_skip=hello_mismatch"); return; }
                 {
+                    if (_helloMismatch) { Log("snap_skip=hello_mismatch"); return; }
                     string hs = Encoding.UTF8.GetString(buf, 0, n);
                     string[] hp = hs.Split('|');
                     if (hp.Length >= 4)
